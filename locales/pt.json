@@ -64,6 +64,10 @@
     "title": "Projetos",
     "projects": {
       "1": {
+        "title": "Blizel",
+        "description": "MicroSaaS com IA que transforma vídeos longos do YouTube em Shorts prontos para publicar, com legendas animadas. Cole um link, revise os melhores momentos e publique em poucos cliques."
+      },
+      "2": {
         "title": "API de Base de Conhecimento com n8n e OpenAI",
         "description": "API de Base de Conhecimento para gerenciar documentos, áudios e imagens, construída usando n8n, MinIO S3 para armazenamento, PostgreSQL para vetores e metadados, e OpenAI para embeddings."
       }

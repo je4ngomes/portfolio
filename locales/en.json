@@ -64,6 +64,10 @@
     "title": "Projects",
     "projects": {
       "1": {
+        "title": "Blizel",
+        "description": "AI-powered MicroSaaS that turns long-form YouTube videos into ready-to-publish Shorts with animated captions. Paste a link, review the best moments, and publish in a few clicks."
+      },
+      "2": {
         "title": "Knowledge Base API with n8n and OpenAI",
         "description": "Knowledge Base API for managing documents, audio, and images, built with n8n workflows, MinIO S3 for storage, PostgreSQL for vectors and metadata, and OpenAI for embeddings."
       }
