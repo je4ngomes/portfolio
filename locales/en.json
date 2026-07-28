@@ -10,13 +10,20 @@
     "title": "Experience",
     "jobs": {
       "1": {
+        "date": "2025 - Present",
+        "title": "Backend Developer",
+        "company": "GFT Technologies",
+        "description": "Maintain and evolve backend microservices in a Node.js and TypeScript environment. Develop new features, improve service reliability and performance, and collaborate with distributed teams following best practices in backend development.",
+        "link": "https://www.gft.com/"
+      },
+      "2": {
         "date": "2023 - 2025",
         "title": "Senior Developer Analyst",
         "company": "Ecglobal for Business",
         "description": "Design and develop scalable features and services while providing technical guidance and support to the team. Collaborate with cross-functional teams to ensure high-quality solutions, conduct code reviews, and advocate for best practices in software development and system architecture.",
         "link": "https://business.ecglobal.com/en/"
       },
-      "2": {
+      "3": {
         "date": "2022 - 2023",
         "title": "Mid-Level Developer Analyst",
         "company": "Ecglobal for Business",
@@ -34,7 +41,7 @@
         ],
         "link": "https://business.ecglobal.com/en/"
       },
-      "3": {
+      "4": {
         "date": "2020 - 2022",
         "title": "Junior Developer Analyst",
         "company": "Ecglobal for Business",
