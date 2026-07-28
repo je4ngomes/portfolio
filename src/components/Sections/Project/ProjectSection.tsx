@@ -12,7 +12,7 @@ export default function ProjectSection() {
       description: t("projects.1.description"),
       thumbnail: "/assets/blizel.png",
       tags: ["Next.js", "React", "Python", "TypeScript", "AI", "MicroSaaS"],
-      link: "https://blizel.com",
+      link: "https://blizel.com/?ref=jeanjesus.dev",
     },
     {
       id: "2",
