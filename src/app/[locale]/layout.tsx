@@ -99,7 +99,7 @@ const portugueseMetadata: Metadata = {
 export async function generateMetadata({
   params,
 }: {
-  params: Promise<{ locale: Lang }>;
+  params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
 
@@ -115,9 +115,9 @@ export default async function RootLayout({
   params,
 }: {
   children: React.ReactNode;
-  params: Promise<{ locale: Lang }>;
+  params: Promise<{ locale: string }>;
 }) {
-  const { locale } = await params;
+  const { locale } = (await params) as { locale: Lang };
 
   const messages = await getMessages();
 
