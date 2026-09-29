@@ -64,10 +64,14 @@
     "title": "Projetos",
     "projects": {
       "1": {
+        "title": "Café District",
+        "description": "Jogo casual de gerenciamento de cafeteria, direto no navegador. Prepare bebidas e doces sob encomenda, atenda os clientes antes que a paciência acabe, decore o espaço, cultive uma horta e contrate funcionários, com progresso salvo na nuvem e suporte a desktop e celular."
+      },
+      "2": {
         "title": "Blizel",
         "description": "MicroSaaS com IA que transforma vídeos longos do YouTube em Shorts prontos para publicar, com legendas animadas. Cole um link, revise os melhores momentos e publique em poucos cliques."
       },
-      "2": {
+      "3": {
         "title": "API de Base de Conhecimento com n8n e OpenAI",
         "description": "API de Base de Conhecimento para gerenciar documentos, áudios e imagens, construída usando n8n, MinIO S3 para armazenamento, PostgreSQL para vetores e metadados, e OpenAI para embeddings."
       }

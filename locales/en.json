@@ -64,10 +64,14 @@
     "title": "Projects",
     "projects": {
       "1": {
+        "title": "Café District",
+        "description": "Cozy browser-based café management game. Brew and bake to order, serve guests before their patience runs out, decorate your space, grow a garden, and hire staff, with cloud saves and play on desktop or mobile."
+      },
+      "2": {
         "title": "Blizel",
         "description": "AI-powered MicroSaaS that turns long-form YouTube videos into ready-to-publish Shorts with animated captions. Paste a link, review the best moments, and publish in a few clicks."
       },
-      "2": {
+      "3": {
         "title": "Knowledge Base API with n8n and OpenAI",
         "description": "Knowledge Base API for managing documents, audio, and images, built with n8n workflows, MinIO S3 for storage, PostgreSQL for vectors and metadata, and OpenAI for embeddings."
       }
